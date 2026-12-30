@@ -2,7 +2,7 @@
 
 Protótipo funcional de uma aplicação web local pensada para apoiar fluxos criativos de gráfica, reunindo geração de imagem 2D e conversão de imagens em modelos 3D (`.GLB` e `.STL`) prontos para preparação em slicer.
 
-> **Nota de transparência:** A conceção, direção de prompts técnicos, organização da interface, redação do guia passo a passo e termos de uso foram desenvolvidos por mim com apoio de assistentes de código com IA na integração técnica (React e Python). O código-fonte permanece privado; os motores de IA open-source executados localmente mantêm as respetivas licenças originais.
+> **Nota de transparência:** A conceção, direção de prompts técnicos, organização da interface, redação do guia passo a passo e termos de uso foram desenvolvidos por mim com apoio de assistentes de código com IA na integração técnica (React e Python). Os motores de IA open-source executados localmente mantêm as respetivas licenças originais.
 
 ## O que a v1.0 já faz
 
@@ -18,6 +18,10 @@ Protótipo funcional de uma aplicação web local pensada para apoiar fluxos cri
 ![Estúdio 3D — Modelo e métricas da malha](./docs/03-estudio-3d-modelo.png)
 ![Guia interativo passo a passo](./docs/04-guia-interativo.png)
 ![Termos de Uso e Privacidade](./docs/05-termos-privacidade.png)
+
+## Notas sobre execução local
+
+Este repositório reúne a interface (`studio-ia/`), o servidor local (`server.py`), o adaptador 3D (`server_3d.py`) e os scripts de arranque Windows. Os motores pesados (`Fooocus` e `Hunyuan3D-2`), modelos e ambientes virtuais não estão incluídos por tamanho e licenciamento — os caminhos em `server.py` e nos scripts `.bat` apontam para uma instalação local em `C:\AImaginar\`.
 
 ## Tecnologias e ferramentas no projeto
 
